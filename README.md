@@ -11,8 +11,8 @@ It is a beginner-friendly project that demonstrates how to use APIs, handle JSON
 ---
 
 ## Internship Details
-- Name : Sahil Rawal
-- Intern ID : CITS4175
+- Name : Simranjit Kaur
+- Intern ID : CITS3897
 - Organistation : CODTECH
 
 ## Features
