@@ -11,8 +11,7 @@ It is a beginner-friendly project that demonstrates how to use APIs, handle JSON
 ---
 
 ## Internship Details
-- Name : Simranjit Kaur
-- Intern ID : CITS3897
+- Name : Taniya
 - Organistation : CODTECH
 
 ## Features
